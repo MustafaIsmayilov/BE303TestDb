@@ -130,3 +130,4 @@ C:\Users\ASUS\source\repos\BE303TestDbTask\BE303TestDbTask\obj\Debug\net8.0\refi
 C:\Users\ASUS\source\repos\BE303TestDbTask\BE303TestDbTask\obj\Debug\net8.0\BE303TestDbTask.pdb
 C:\Users\ASUS\source\repos\BE303TestDbTask\BE303TestDbTask\obj\Debug\net8.0\BE303TestDbTask.genruntimeconfig.cache
 C:\Users\ASUS\source\repos\BE303TestDbTask\BE303TestDbTask\obj\Debug\net8.0\ref\BE303TestDbTask.dll
+C:\Users\ASUS\source\repos\BE303TestDbTask\BE303TestDbTask\obj\Debug\net8.0\BE303TestDbTask.sourcelink.json
